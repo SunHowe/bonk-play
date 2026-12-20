@@ -1,0 +1,186 @@
+{
+  "1028": {
+    "name": "雷击",
+    "icon": "c6e68077.tcp",
+    "field": "jns_7",
+    "effect": "0E30CD44.tcp",
+    "variant": "雷击",
+    "frames": 13
+  },
+  "1029": {
+    "name": "落岩",
+    "icon": "fbeedd94.tcp",
+    "field": "jns_7",
+    "effect": "0AC30DE6.tcp",
+    "variant": "落岩",
+    "frames": 12
+  },
+  "1030": {
+    "name": "水攻",
+    "icon": "511e729.tcp",
+    "field": "jns_7",
+    "effect": "F933209B.tcp",
+    "variant": "水攻",
+    "frames": 14
+  },
+  "1031": {
+    "name": "烈火",
+    "icon": "b0cbebbf.tcp",
+    "field": "jns_7",
+    "effect": "D112913D.tcp",
+    "variant": "烈火",
+    "frames": 15
+  },
+  "1071": {
+    "name": "奔雷咒",
+    "icon": "aa631753.tcp",
+    "field": "jns_7",
+    "effect": "F54C4025.tcp",
+    "variant": "奔雷咒3",
+    "frames": 15
+  },
+  "1072": {
+    "name": "泰山压顶",
+    "icon": "1ba20d9e.tcp",
+    "field": "jns_7",
+    "effect": "AABBCC00.tcp",
+    "variant": "泰山压顶",
+    "frames": 22
+  },
+  "1073": {
+    "name": "水漫金山",
+    "icon": "9d368b02.tcp",
+    "field": "jns_7",
+    "effect": "C9C4951D.tcp",
+    "variant": "水漫金山",
+    "frames": 24
+  },
+  "1074": {
+    "name": "地狱烈火",
+    "icon": "fbbbe334.tcp",
+    "field": "jns_7",
+    "effect": "DED2253F.tcp",
+    "variant": "替换地狱烈火",
+    "frames": 13
+  },
+  "1003": {
+    "name": "吸血",
+    "icon": "27d53971.tcp",
+    "field": "jns_7"
+  },
+  "1004": {
+    "name": "连击",
+    "icon": "4534723b.tcp",
+    "field": "jns_7"
+  },
+  "1009": {
+    "name": "再生",
+    "icon": "c3f77e8f.tcp",
+    "field": "jns_7"
+  },
+  "1012": {
+    "name": "必杀",
+    "icon": "e1da16d6.tcp",
+    "field": "jns_7"
+  },
+  "1015": {
+    "name": "招架",
+    "icon": "8e539bba.tcp",
+    "field": "jns_7"
+  },
+  "1017": {
+    "name": "敏捷",
+    "icon": "baba11e3.tcp",
+    "field": "jns_7"
+  },
+  "1018": {
+    "name": "强力",
+    "icon": "56f51981.tcp",
+    "field": "jns_7"
+  },
+  "1019": {
+    "name": "防御",
+    "icon": "5728f4b.tcp",
+    "field": "jns_7"
+  },
+  "1024": {
+    "name": "魔之心",
+    "icon": "2ad5089a.tcp",
+    "field": "jns_7"
+  },
+  "1025": {
+    "name": "神佑复生",
+    "icon": "54037cff.tcp",
+    "field": "jns_7"
+  },
+  "1032": {
+    "name": "法术连击",
+    "icon": "83251a3c.tcp",
+    "field": "jns_7"
+  },
+  "1033": {
+    "name": "法术暴击",
+    "icon": "52d97379.tcp",
+    "field": "jns_7"
+  },
+  "1046": {
+    "name": "高级吸血",
+    "icon": "515a38ad.tcp",
+    "field": "jns_7"
+  },
+  "1047": {
+    "name": "高级连击",
+    "icon": "4eca2a0f.tcp",
+    "field": "jns_7"
+  },
+  "1052": {
+    "name": "高级再生",
+    "icon": "1be87c60.tcp",
+    "field": "jns_7"
+  },
+  "1055": {
+    "name": "高级必杀",
+    "icon": "63b6486d.tcp",
+    "field": "jns_7"
+  },
+  "1058": {
+    "name": "高级招架",
+    "icon": "1adfdd2b.tcp",
+    "field": "jns_7"
+  },
+  "1060": {
+    "name": "高级敏捷",
+    "icon": "4a654a53.tcp",
+    "field": "jns_7"
+  },
+  "1061": {
+    "name": "高级强力",
+    "icon": "d466b3d1.tcp",
+    "field": "jns_7"
+  },
+  "1062": {
+    "name": "高级防御",
+    "icon": "60551819.tcp",
+    "field": "jns_7"
+  },
+  "1067": {
+    "name": "高级魔之心",
+    "icon": "9a24567a.tcp",
+    "field": "jns_7"
+  },
+  "1068": {
+    "name": "高级神佑复生",
+    "icon": "799e08ce.tcp",
+    "field": "jns_7"
+  },
+  "1083": {
+    "name": "高级法术连击",
+    "icon": "cfb487a4.tcp",
+    "field": "jns_7"
+  },
+  "1084": {
+    "name": "高级法术暴击",
+    "icon": "7b7e1f49.tcp",
+    "field": "jns_7"
+  }
+}

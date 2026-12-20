@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta name="robots" content="noindex,nofollow,noarchive">
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#103e47" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>梦幻西游 BONK · 云海试炼</title>
+    <link rel="icon" href="art/icons/2035.webp" />
+    <link rel="preload" href="art/brush.woff2" as="font" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="game/game.css" />
+  </head>
+  <body>
+    <main id="lobby">
+      <div class="petals"></div>
+      <section class="stage">
+        <h1><span>梦幻西游</span><b>BONK</b></h1>
+        <div class="tools">
+          <button class="sound round" aria-label="音效"></button>
+          <button id="bag"><img src="art/events/token.png">背包</button>
+          <button id="records" data-icon="trophy">战绩</button>
+        </div>
+        <div id="work-tools">
+          <button id="attributes"><img src="art/events/attributes.png" alt="">属性</button>
+          <button id="train"><img src="art/events/book.png"><span>打书</span></button>
+          <button id="fusion"><img src="art/events/fusion.png" alt="">炼妖</button>
+        </div>
+        <canvas id="preview" width="720" height="640" title="点击预览攻击"></canvas>
+        <div class="identity">
+          <div class="name">
+            <i id="rarity"></i><strong id="petName"></strong
+            ><button id="favorite" aria-label="收藏" data-icon="star"></button>
+          </div>
+          <div id="stats"></div>
+          <div id="starting"></div>
+        </div>
+      </section>
+      <section class="panel roster">
+        <header>
+          <h2>召唤兽仓库</h2>
+          <span id="count"></span
+          ><label
+            ><i data-icon="search"></i
+            ><input type="search" id="search" placeholder="搜索" aria-label="搜索召唤兽" autocomplete="off"
+          /></label>
+          <button id="random" class="round" aria-label="随机选择" title="随机选择" data-icon="dice"></button>
+          <button class="round" id="help" aria-label="玩法说明" data-icon="help"></button>
+        </header>
+        <div id="grid"></div>
+        <div class="pages">
+          <button id="prev" aria-label="上一页" data-icon="left"></button><span id="page"></span
+          ><button id="next" aria-label="下一页" data-icon="right"></button>
+        </div>
+        <footer>
+          <button id="map" title="选择地图"></button><button class="gold" id="start"><i data-icon="swords"></i>开始战斗</button>
+        </footer>
+      </section>
+    </main>
+    <section id="arena" hidden>
+      <canvas id="world"></canvas><canvas id="fx"></canvas>
+      <div id="hud">
+        <div class="profile">
+          <img id="face" />
+          <div>
+            <strong id="level"></strong>
+            <div class="bar"><i id="hp"></i><span id="health"></span></div>
+            <div class="bar small"><i id="xp"></i></div>
+          </div>
+        </div>
+        <div id="clock">
+          <b id="time"></b><span id="phase"></span><span id="wave"></span>
+          <div id="boss" hidden>
+            <small></small>
+            <div class="bar"><i></i></div>
+          </div>
+        </div>
+        <div id="controls">
+          <b id="kills"></b><button class="sound round" aria-label="音效"></button
+          ><button class="round" id="pause" aria-label="暂停" data-icon="pause"></button>
+        </div>
+        <div id="runLoot"><img src="art/events/token.png"><b id="tokenCount"></b><img src="art/events/shard.png"><b id="shardCount"></b><span class="coin" aria-label="金币"></span><b id="goldCount"></b></div>
+        <div id="skills"></div>
+        <div id="actions">
+          <div id="nearby" hidden></div>
+          <button id="catch" data-icon="catch">交互</button>
+          <button id="dash" data-icon="bolt">闪避</button>
+          <button id="ult" data-icon="sun">绝技</button>
+        </div>
+        <div id="stick"><i></i></div>
+        <div id="notice"></div>
+      </div>
+    </section>
+    <dialog id="modal" class="panel"></dialog>
+    <script type="module" src="game.min.js"></script>
+  </body>
+</html>
